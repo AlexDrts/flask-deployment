@@ -1,0 +1,6 @@
+{
+  "fileUris": [
+    "https://raw.githubusercontent.com/AlexDrts/flask-deployment/master/install-app.sh"
+  ],
+  "commandToExecute": "bash install-app.sh"
+}
